@@ -41,7 +41,7 @@ footer{text-align:center;color:#777;padding:30px;font-size:13px}
 <h2>⚔️ From Dirt to Iron — The Forge</h2>
 <p>Zero silver. Three days of grain. Two hundred mouths. Five people to save a barony everyone called worthless.</p>
 <div class="grid">
-<div class="card"><p class="role">PROTAGONIST</p><b>Caelum Vance</b><p class="quote">"We have thirty days to become worth robbing."</p><p>Turnaround specialist in a dead heir's body. No magic — just a ledger that sees the world as a balance sheet.</p></div>
+<div class="card"><p class="role">PROTAGONIST</p><b>Caelum Vance</b><p class="quote">"We have thirty days to become worth robbing."</p><p>Turnaround specialist in a dead heir's body. No magic — just a ledger that sees the world as a balance sheet.</p><button onclick="vote('Caelum Vance','caelum')" style="background:#d4a017;border:none;padding:8px 14px;border-radius:20px;font-weight:800;cursor:pointer;margin-top:8px">❤️ Vote</button> <span id="caelum">0 votes ❤️</span>  </div>
 <div class="card"><p class="role">VETERAN SQUIRE</p><b>Garrick</b><p class="quote">"The books are dead, my lord. So are we, if we don't move."</p><p>Kept the barony alive when everyone left. Knows where the debts — and the bodies — are buried.</p></div>
 <div class="card"><p class="role">VETERAN SQUIRE</p><b>Thorne</b><p class="quote">"Say the word, and I go first."</p><p>Quiet in the hall, deadly on the road. Trusts Caelum because Caelum counted mouths before swords.</p></div>
 <div class="card"><p class="role">EXILED ELVEN BOTANIST</p><b>Lyra</b><p class="quote">"Everything has a price. Even mercy."</p><p>Exiled elf, master of plants. She can turn rock into fertilizer — and a barony into a garden.</p></div>
@@ -78,5 +78,31 @@ footer{text-align:center;color:#777;padding:30px;font-size:13px}
 <div style="text-align:center"><a class="btn" href="read.html">Read Free — Dirt to Iron</a><a class="btn" href="https://arcverse.gumroad.com/l/fromdirttoiron">Buy $1</a></div>
 </section>
 <footer>© 2026 ArcForgeAnime. All characters are original works.</footer>
+  <script>
+// Newton Class - First JavaScript: Vote Counter
+// localStorage = browser memory, e go remember votes even after refresh
+
+function vote(name, id) {
+  let key = "vote_" + id;
+  let current = localStorage.getItem(key);
+  if (!current) { current = 0; } else { current = parseInt(current); }
+  current = current + 1;
+  localStorage.setItem(key, current);
+  document.getElementById(id).innerText = current + " votes ❤️";
+  alert("You voted for " + name + "! Thank you for joining the Forge.");
+}
+
+// When page loads, show saved votes
+window.onload = function() {
+  let all = ["caelum","garrick","thorne","lyra","korg","kael","sohei","reyna","ashgrim","myra","sora","haru","ren","hanazono","takahashi"];
+  for (let i = 0; i < all.length; i++) {
+    let id = all[i];
+    let saved = localStorage.getItem("vote_" + id);
+    if (saved) {
+      document.getElementById(id).innerText = saved + " votes ❤️";
+    }
+  }
+}
+</script>
 </body>
 </html>
