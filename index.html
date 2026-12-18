@@ -9,11 +9,12 @@
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 :root{--orange:#ff6b1a;--amber:#ffb800;--ice:#4ec9ff;--dark:#050a18;--card:#0d152e;--line:rgba(255,255,255,.12)}
+html{scroll-behavior:smooth}
 body{background:var(--dark);color:#fff;font-family:Inter,sans-serif;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
 .topbar{background:#000;text-align:center;padding:8px;font-size:12px;letter-spacing:1px;color:#ffd9a0;border-bottom:1px solid var(--line)}
 .topbar b{color:var(--amber)}
-nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(5,10,24,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(5,10,24,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .logo{font-family:'Bebas Neue';font-size:28px;letter-spacing:2px}
 .logo span{color:var(--orange)}
 .navlinks{display:flex;gap:20px;font-size:13px;font-weight:600}
@@ -39,7 +40,7 @@ nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;
 .hero-card .overlay{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(0,0,0,.78);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;justify-content:space-between;align-items:center;gap:10px}
 .badge{position:absolute;top:14px;left:14px;background:#ff1a1a;color:#fff;padding:8px 12px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:1px;z-index:2}
 .badge2{position:absolute;top:14px;right:14px;background:#ffb800;color:#000;padding:8px 12px;border-radius:999px;font-size:12px;font-weight:800;z-index:2}
-.section{max-width:1200px;margin:auto;padding:40px 5%}
+.section{max-width:1200px;margin:auto;padding:40px 5%;scroll-margin-top:80px}
 .section h2{font-family:'Bebas Neue';font-size:42px;letter-spacing:1px;margin-bottom:6px}
 .section h2 span{color:var(--orange)}
 .sub{opacity:.7;margin-bottom:22px;line-height:1.6}
@@ -78,10 +79,10 @@ footer a{color:var(--amber);font-weight:700}
 <a class="btn btn-small" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">Get Season One — $1</a>
 </nav>
 
-<!-- HERO - EMBERFALL - KEPT LIKE YOU LIKED -->
+<!-- HERO -->
 <section class="hero">
 <div>
-<span class="kicker">✦ ORIGINAL ANIME • DARK FANTASY • NIGERIA TO THE WORLD</span>
+<span class="kicker">✦ ORIGINAL ANIME • DARK FANTASY</span>
 <h1>EMBERFALL:<br><em>THE LAST</em><br><i>EMBER</i></h1>
 <div class="jp">最後の残り火 — SAIGO NO NOKORIBI</div>
 <p><b>A boy. A sister. A forbidden flame.</b><br>In Cinderfall, it is illegal to be warm. Ren's sister Mira is dying from the cold disease. To save her, he makes a deal with the last ember. Rule: <b style="color:#ffb800">1 flame = 1 day of his life.</b></p>
@@ -96,16 +97,16 @@ footer a{color:var(--amber);font-weight:700}
 <div class="hero-card">
 <span class="badge">🔥 FULL SEASON</span><span class="badge2">SEASON ONE</span>
 <img src="hero.jpg" alt="The Last Ember Season One Cover">
-<div class="overlay"><div><b>THE LAST EMBER — SEASON ONE</b><br><small style="opacity:.7">By Olojo Oluwasayemidotun Newton</small></div><a class="btn btn-small" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">$1 →</a></div>
+<div class="overlay"><div><b>THE LAST EMBER — SEASON ONE</b><br><small style="opacity:.7">By ArcForgeAnime</small></div><a class="btn btn-small" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">$1 →</a></div>
 </div>
 </section>
 
-<!-- BOOKS / SHOP - BOTH BOOKS -->
-<section class="section" id="book">
+<!-- SHOP - BOTH BOOKS - THIS IS THE ID THAT WAS MISSING -->
+<section class="section" id="shop">
+<div id="book" style="scroll-margin-top:80px"></div>
 <h2>SHOP — <span>BOTH BOOKS — $1 EACH</span></h2>
 <p class="sub">Support original anime. Every purchase helps us animate EMBERFALL + From Dirt to Iron.</p>
 <div class="grid2">
-<!-- LAST EMBER BOOK -->
 <div class="book" style="grid-template-columns:1fr">
 <img src="hero.jpg" alt="Last Ember Book">
 <div>
@@ -117,7 +118,6 @@ footer a{color:var(--amber);font-weight:700}
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px"><a class="btn" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">Buy Now — $1 →</a><a class="btn btn-ghost btn-small" href="#read-ember">Read Ch.1 Free</a></div>
 </div>
 </div>
-<!-- DIRT TO IRON BOOK -->
 <div class="book" style="grid-template-columns:1fr;border-color:rgba(78,201,255,.35)">
 <img src="dirt.jpeg" alt="From Dirt to Iron Book">
 <div>
@@ -156,7 +156,7 @@ footer a{color:var(--amber);font-weight:700}
 <!-- CHARACTERS WITH VOTING -->
 <section class="section" id="characters">
 <h2>MEET THE <span>CHARACTERS</span> — VOTE FOR YOUR FAVOURITE</h2>
-<p class="sub">Tap ❤️ to vote. Your vote helps us decide who gets more screen time in Season Two. Voting is saved on your device.</p>
+<p class="sub">Tap ❤️ to vote. Your vote helps us decide who gets more screen time in Season Two.</p>
 <div class="char-grid" id="charGrid">
 <div class="char-card" data-id="ren"><div class="char-emoji">🔥</div><h3>REN — The Ember Boy</h3><p style="font-size:13px;opacity:.8">Age 16. Quiet. Brave. Will burn his whole life to save his sister. — The Last Ember</p><button class="vote-btn" onclick="vote(this)">❤️ Vote • <span class="count">124</span></button></div>
 <div class="char-card" data-id="mira"><div class="char-emoji">💙</div><h3>MIRA — The Little Sister</h3><p style="font-size:13px;opacity:.8">Age 9. Sick with cold disease. Loves stories. The heart of the story. — The Last Ember</p><button class="vote-btn" onclick="vote(this)">❤️ Vote • <span class="count">198</span></button></div>
@@ -173,14 +173,12 @@ footer a{color:var(--amber);font-weight:700}
 <h2>READ <span>FREE CHAPTERS</span> — THEN UNLOCK FULL SEASON</h2>
 <p class="sub">Read Chapter 1 free. Loved it? Unlock the full season for $1.</p>
 <div class="grid2">
-<!-- EMBER -->
 <div class="story" id="read-ember">
 <span class="pill">🔥 THE LAST EMBER — CHAPTER 1 FREE</span>
 <h3>CHAPTER 1: THE LAST EMBER</h3>
 <p>It was illegal to be warm in Cinderfall.<br><br>No candles. No stoves. No fire. The Frost Queen had banned it all. Anyone caught with a flame was taken to the Ice Tower and never came back.<br><br>Ren pulled his thin coat tighter as he walked through the snow. His breath came out in white clouds. His hands were numb. But he didn't care about his hands. He cared about the small girl coughing in the tiny house at the edge of the city.<br><br>Mira. His little sister. She was dying from the cold disease.<br><br>"Hold on, Mira," he whispered. "I'm coming. I'll find a way."<br><br>That night, in the ruins of the old forge, Ren found it. A single ember. Still burning. After 100 years of ice. It glowed orange in the dark like a tiny sun.<br><br>"Please," Ren said, falling to his knees. "Save her."<br><br>The ember spoke. Its voice was like crackling fire.<br><br>"I can save her. But fire is never free, boy. 1 flame = 1 day of your life. How many days will you give?"<br><br>Ren didn't hesitate. "All of them. If I have to."<br><br>And the ember jumped into his chest.</p>
 <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><a class="btn" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">🔓 Unlock Full Season — $1 →</a><a class="btn btn-ghost btn-small" href="https://www.youtube.com/@ArcForgeAnime" target="_blank">Watch on YouTube</a></div>
 </div>
-<!-- DIRT -->
 <div class="story" id="read-dirt">
 <span class="pill">⚔️ FROM DIRT TO IRON — CHAPTER 1 FREE</span>
 <h3>CHAPTER 1: ZERO SILVER</h3>
@@ -206,7 +204,7 @@ footer a{color:var(--amber);font-weight:700}
 
 <footer>
 <b>ARCFORGE ANIME</b><br>
-All stories are original. Created by Olojo Oluwasayemidotun Newton — ArcForge.<br>
+All stories are original. Created by ArcForge.<br>
 © 2026 ArcForgeAnime. All rights reserved. • <a href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">Last Ember $1</a> • <a href="https://arcverse.gumroad.com/l/fromdirttoiron" target="_blank">From Dirt to Iron $1</a>
 </footer>
 
