@@ -3,125 +3,178 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ArcForgeAnime — Original Anime & Stories</title>
+<title>ArcForge — EMBERFALL: The Last Ember | Original Anime</title>
+<meta name="description" content="ArcForgeAnime — EMBERFALL: The Last Ember Season One. A boy. A sister. A forbidden flame. 1 flame = 1 day of his life.">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@700&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-body{margin:0;background:#0f0f0f;color:#fff}
-.navbar{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:#000;position:sticky;top:0;z-index:100;border-bottom:1px solid #2a2a2a}
-.logo{font-weight:900;font-size:20px;letter-spacing:1px}
-.logo span{color:#d4a017}
-.navbar nav{display:flex;gap:18px;flex-wrap:wrap}
-.navbar nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:600}
-.navbar nav a:hover{color:#d4a017}
-header{background:#111;padding:50px 20px;text-align:center;border-bottom:3px solid #d4a017}
-header h1{font-size:42px;margin:0}
-header h1 span{color:#d4a017}
-header p{color:#bbb;max-width:650px;margin:14px auto;line-height:1.6}
-.btn{display:inline-block;background:#d4a017;color:#111;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:800;margin:6px}
-.btn2{display:inline-block;background:#fff;color:#111;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:800;margin:6px}
-.btn3{display:inline-block;background:#333;color:#fff;padding:12px 24px;border-radius:30px;text-decoration:none;font-weight:800;margin:6px}
-section{max-width:1000px;margin:0 auto;padding:30px 20px}
-.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
-.card{background:#1a1a1a;border:1px solid #2a2a2a;border-radius:18px;padding:22px}
-.card h3{margin:0 0 8px;font-size:20px}
-.card p{color:#bbb;line-height:1.6;font-size:14px}
-.tag{display:inline-block;background:#2a2200;color:#d4a017;padding:5px 10px;border-radius:20px;font-size:11px;font-weight:700}
-.tag-green{display:inline-block;background:#0a2a12;color:#4ade80;padding:5px 10px;border-radius:20px;font-size:11px;font-weight:700}
-.price{font-size:22px;font-weight:900;color:#d4a017;margin:10px 0}
-.featured{border:2px solid #d4a017}
-footer{text-align:center;color:#777;padding:30px;font-size:13px}
-@media(max-width:800px){.grid{grid-template-columns:1fr}.navbar{flex-direction:column;gap:10px}.navbar nav{gap:12px;justify-content:center}}
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--orange:#ff6b1a;--amber:#ffb800;--ice:#4ec9ff;--dark:#050a18;--card:#0d152e;--line:rgba(255,255,255,.12)}
+body{background:var(--dark);color:#fff;font-family:Inter,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.topbar{background:#000;text-align:center;padding:8px;font-size:12px;letter-spacing:1px;color:#ffd9a0;border-bottom:1px solid var(--line)}
+.topbar b{color:var(--amber)}
+nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:14px 5%;background:rgba(5,10,24,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.logo{font-family:'Bebas Neue';font-size:28px;letter-spacing:2px}
+.logo span{color:var(--orange)}
+.navlinks{display:flex;gap:22px;font-size:13px;font-weight:600;opacity:.9}
+.navlinks a:hover{color:var(--amber)}
+.btn{display:inline-block;background:linear-gradient(90deg,#ff6b1a,#ffb800);color:#000;padding:13px 24px;border-radius:999px;font-weight:800;font-size:14px}
+.btn-blue{background:linear-gradient(90deg,#4ec9ff,#7a5cff);color:#fff}
+.btn-ghost{background:transparent;border:1px solid #fff;color:#fff}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;padding:50px 5% 30px;max-width:1200px;margin:auto}
+.kicker{display:inline-block;background:rgba(255,107,26,.15);border:1px solid var(--orange);color:#ffb800;padding:7px 12px;border-radius:999px;font-size:11px;letter-spacing:2px;font-weight:800}
+.hero h1{font-family:'Bebas Neue';font-size:84px;line-height:.85;margin:16px 0 10px;letter-spacing:1px}
+.hero h1 em{font-style:normal;color:var(--orange);text-shadow:0 0 30px rgba(255,107,26,.6)}
+.hero h1 i{font-style:normal;color:var(--ice)}
+.jp{font-family:'Noto Sans JP';color:#9adfff;font-size:14px;letter-spacing:3px;margin-bottom:12px}
+.hero p{opacity:.85;line-height:1.7;font-size:16px;max-width:520px}
+.tags{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.tag{border:1px solid var(--line);padding:7px 11px;border-radius:999px;font-size:11px;letter-spacing:1px;font-weight:700}
+.tag.fire{border-color:var(--orange);color:#ffb800}
+.tag.ice{border-color:var(--ice);color:var(--ice)}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.hero-card{position:relative;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.hero-card img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover}
+.hero-card .overlay{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(0,0,0,.78);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;justify-content:space-between;align-items:center}
+.badge{position:absolute;top:14px;left:14px;background:#ff1a1a;color:#fff;padding:8px 12px;border-radius:999px;font-size:12px;font-weight:800;letter-spacing:1px}
+.badge2{position:absolute;top:14px;right:14px;background:#ffb800;color:#000;padding:8px 12px;border-radius:999px;font-size:12px;font-weight:800}
+.section{max-width:1200px;margin:auto;padding:40px 5%}
+.section h2{font-family:'Bebas Neue';font-size:42px;letter-spacing:1px;margin-bottom:6px}
+.section h2 span{color:var(--orange)}
+.sub{opacity:.7;margin-bottom:22px;line-height:1.6}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.card h3{font-size:19px;margin:10px 0 8px}
+.card p{opacity:.8;line-height:1.6;font-size:14px}
+.pill{display:inline-block;font-size:11px;letter-spacing:1px;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,.08);font-weight:700}
+.book{background:linear-gradient(135deg,#12081a,#0a1a2e);border:1px solid rgba(255,107,26,.35);border-radius:24px;padding:28px;display:grid;grid-template-columns:.9fr 1.1fr;gap:26px;align-items:center}
+.book img{width:100%;border-radius:18px;box-shadow:0 20px 60px rgba(255,107,26,.25)}
+.price{font-size:38px;font-weight:800}
+.price s{font-size:18px;opacity:.5}
+.price small{font-size:14px;color:#7dff9a}
+.chapters{columns:2;gap:20px;margin:14px 0;font-size:14px;line-height:2;opacity:.9}
+.story{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;line-height:1.8}
+.story h3{font-family:'Bebas Neue';font-size:28px;letter-spacing:1px}
+.readmore{margin-top:14px;display:flex;gap:10px;flex-wrap:wrap}
+input,textarea{width:100%;padding:13px;border-radius:12px;border:1px solid var(--line);background:#080f22;color:#fff;margin-bottom:12px;font-family:Inter}
+footer{border-top:1px solid var(--line);padding:30px 5%;text-align:center;opacity:.8;font-size:13px;line-height:1.8}
+footer a{color:var(--amber);font-weight:700}
+@media(max-width:860px){.hero,.book{grid-template-columns:1fr}.hero h1{font-size:58px}.navlinks{display:none}.grid3{grid-template-columns:1fr}.chapters{columns:1}}
 </style>
 </head>
 <body>
 
-<div class="navbar">
-  <div class="logo">ARC<span>FORGE</span> ANIME</div>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="shop.html">Shop</a>
-    <a href="read.html">Read</a>
-    <a href="characters.html">Characters</a>
-    <a href="https://www.youtube.com/@ArcForgeAnime">YouTube</a>
-  </nav>
+<div class="topbar">🔥 <b>SEASON ONE — FULL BOOK READY</b> — EMBERFALL: The Last Ember — Get it now for $1 on Gumroad</div>
+
+<nav>
+<div class="logo">ARC<span>FORGE</span> <small style="font-size:11px;opacity:.6">ANIME</small></div>
+<div class="navlinks"><a href="#book">BOOK</a><a href="#stories">STORIES</a><a href="#characters">CHARACTERS</a><a href="#shop">SHOP</a><a href="#contact">CONTACT</a></div>
+<a class="btn" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">Get Season One — $1</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<span class="kicker">✦ ORIGINAL ANIME • DARK FANTASY • NIGERIA TO THE WORLD</span>
+<h1>EMBERFALL:<br><em>THE LAST</em><br><i>EMBER</i></h1>
+<div class="jp">最後の残り火 — SAIGO NO NOKORIBI</div>
+<p><b>A boy. A sister. A forbidden flame.</b><br>In Cinderfall, it is illegal to be warm. Ren's sister Mira is dying from the cold disease. To save her, he makes a deal with the last ember. Rule: <b style="color:#ffb800">1 flame = 1 day of his life.</b></p>
+<div class="tags"><span class="tag fire">🔥 FIRE</span><span class="tag ice">❄️ ICE</span><span class="tag">⚔️ BETRAYAL</span><span class="tag">💙 HOPE</span><span class="tag">10 CHAPTERS</span></div>
+<div class="hero-btns">
+<a class="btn" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">📖 Get Full Book — $1</a>
+<a class="btn btn-blue" href="https://www.youtube.com/@ArcForgeAnime" target="_blank">▶ Watch on YouTube</a>
+<a class="btn btn-ghost" href="#chapter1">Read Chapter 1 Free ↓</a>
+</div>
+<p style="font-size:12px;margin-top:12px;opacity:.6">⭐ Season One Complete • No Cliffhanger Waiting • PDF • Read on Phone / Tablet / PC</p>
 </div>
 
-<header>
-<h1>ARC<span>FORGE</span> ANIME</h1>
-<p>Original anime, manga and stories forged from scratch. No copies. No magic shortcuts. Just story, iron and heart.</p>
-<a class="btn" href="shop.html">🛒 Shop — $1 Launch</a>
-<a class="btn2" href="read.html">📖 Read Free Chapter</a>
-<a class="btn2" href="characters.html">👥 Meet Characters</a>
-<br>
-<a class="btn3" href="https://www.youtube.com/@ArcForgeAnime">▶️ YouTube</a>
-</header>
-
-<section>
-<h2>🔥 Featured — From Dirt to Iron</h2>
-<div class="card featured">
-<span class="tag">FLAGSHIP • EPISODE 1 ANIMATION IN PRODUCTION • $1 LAUNCH</span>
-<h3>From Dirt to Iron</h3>
-<p>Zero silver. Three days of grain. Two hundred starving mouths. A worked-to-death turnaround specialist wakes up as heir of a bankrupt barony in a world with no magic — and plans to audit it back to life.</p>
-<p><b>Complete Season One — 52 Pages PDF</b></p>
-<div class="price">$1 <span style="font-size:14px;color:#888;text-decoration:line-through">$5</span></div>
-<a class="btn" href="read.html">📖 Read Free Chapter</a>
-<a class="btn2" href="characters.html">👥 Meet Characters</a>
-<a class="btn" href="https://arcverse.gumroad.com/l/fromdirttoiron">Buy Season One — $1</a>
-<a class="btn2" href="shop.html">Visit Shop →</a>
+<div class="hero-card">
+<span class="badge">🔥 FULL SEASON</span><span class="badge2">SEASON ONE</span>
+<img src="hero.jpg" alt="The Last Ember Season One Cover">
+<div class="overlay"><div><b>THE LAST EMBER — SEASON ONE</b><br><small style="opacity:.7">By Olojo Oluwasayemidotun Newton</small></div><a class="btn" style="padding:10px 16px" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">$1 →</a></div>
 </div>
-
-<h2 style="margin-top:40px">📺 Series</h2>
-<div class="grid">
-<div class="card">
-<span class="tag">DARK FANTASY • ONGOING</span>
-<h3>Wolves of the Ember Pact</h3>
-<p>18-year-old Kael Ashwood never wanted a bond. But when he is unwillingly bound to Sohei — a wolf-spirit caged for 300 years — he inherits a war he didn't start, a power he can't control, and a pack that wants him dead or crowned.</p>
-<p style="color:#fff;font-size:13px"><b>Kael + Sohei • 300-Year Bond • Pack War</b></p>
-<a class="btn2" href="characters.html">Meet Wolves →</a>
-</div>
-
-<div class="card">
-<span class="tag-green">ROMANCE DRAMA • ONGOING</span>
-<h3>Room 402</h3>
-<p>High school sweethearts. One vanished the week after graduation. Four years later, a scammer landlord double-books Room 402 in Tokyo — and Sora Minami and Haru Kitagawa are forced to share the same apartment. Second chance? Or do the secrets that broke them still live in both of them?</p>
-<p style="color:#fff;font-size:13px"><b>Sora x Haru • Tokyo • Second Chance</b></p>
-<a class="btn2" href="characters.html">Meet Room 402 →</a>
-</div>
-
-<div class="card">
-<span class="tag">FANTASY • UPCOMING</span>
-<h3>From Dirt to Iron</h3>
-<p>Zero silver. Three days of grain. Two hundred starving mouths. Caelum Vance inherits a barren barony and a ledger that treats the world like a balance sheet. Read it now, watch the animation soon.</p>
-<a class="btn" href="read.html">Read Free →</a>
-<a class="btn2" href="shop.html">Shop $1 →</a>
-</div>
-</div>
-
-<h2 style="margin-top:40px">🔥 Join the Forge — Get Free Chapter + Episode 1 Alert</h2>
-<div class="card featured" style="text-align:center">
-<p>Join early fans. Get Free Chapter 1 + alert when Episode 1 animation drops. No spam, only Forge fire.</p>
-<form action="https://formspree.io/f/xvkrqajr" method="POST">
-<input type="email" name="email" placeholder="Enter your email..." required style="padding:12px 16px;border-radius:30px;border:none;width:70%;max-width:300px;margin:6px;font-size:15px">
-<br>
-<input type="hidden" name="_subject" value="New Forge Member!">
-<button type="submit" style="background:#d4a017;color:#111;padding:12px 24px;border-radius:30px;border:none;font-weight:800;cursor:pointer;margin:6px">Join the Forge →</button>
-</form>
-<p style="font-size:13px;color:#aaa">Join 100+ early fans already in the Forge 🔥</p>
-</div>
-
-<h2 style="margin-top:40px">🎬 Watch on YouTube</h2>
-<p style="color:#bbb">Episode 1 animation for From Dirt to Iron is in production. Subscribe for trailers, lore and behind-the-scenes.</p>
-<a class="btn2" href="https://www.youtube.com/@ArcForgeAnime">Visit YouTube →</a>
-
-<h2 style="margin-top:40px">📚 Shop</h2>
-<p style="color:#bbb">Complete Season One PDF — Launch Price $1. Instant download, read on your phone.</p>
-<a class="btn" href="https://arcverse.gumroad.com/l/fromdirttoiron">Buy Now — $1</a>
 </section>
 
-<footer>© 2026 ArcForgeAnime. All stories are original works. All rights reserved.</footer>
-<script type="module">
-import { inject } from 'https://cdn.jsdelivr.net/npm/@vercel/analytics@2/dist/index.js';
-inject();
-</script>
+<!-- BOOK -->
+<section class="section" id="book">
+<div class="book">
+<img src="hero.jpg" alt="Last Ember Book Cover">
+<div>
+<span class="pill">📚 OFFICIAL BOOK • SEASON ONE</span>
+<h2 style="font-family:'Bebas Neue';font-size:48px;line-height:.9;margin:12px 0">THE LAST EMBER<br><span style="color:#ff6b1a">SEASON ONE — FULL BOOK</span></h2>
+<p style="opacity:.85;line-height:1.7">Complete Season One. All 10 Chapters. The full story of Ren, Mira, and the deal that costs him his life — one flame at a time.</p>
+<div class="chapters">
+1. The Last Ember<br>2. The Girl With The Burning Sword<br>3. First Flame<br>4. The Forge Reborn<br>5. The Frost Queen<br>6. The Betrayal<br>7. The Pact Breaks<br>8. Fire vs Ice<br>9. The Last Day<br>10. Emberfall
+</div>
+<div class="price">$1 <s>$5</s> <small>• Launch Price • Free Season Two Updates</small></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+<a class="btn" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">Buy Now on Gumroad — $1</a>
+<a class="btn btn-ghost" href="#chapter1">Read Chapter 1 Free</a>
+</div>
+<p style="font-size:12px;opacity:.6;margin-top:10px">Secure checkout via Gumroad • Instant PDF download • PDF • English • 120 Pages</p>
+</div>
+</div>
+</section>
+
+<!-- STORIES -->
+<section class="section" id="stories">
+<h2>OUR <span>STORIES</span></h2><p class="sub">Original anime worlds. Created by ArcForge. No copies. No remakes.</p>
+<div class="grid3">
+<div class="card"><span class="pill" style="color:#ffb800">🔥 MAIN SERIES</span><h3>EMBERFALL: The Last Ember</h3><p>Ren trades his life for fire to save his sister. 1 flame = 1 day. How many days would you give for someone you love?</p><p style="margin-top:12px"><b style="color:#7dff9a">● Season One — OUT NOW — $1</b></p><a class="btn" style="margin-top:12px;padding:10px 16px" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">Get Season One</a></div>
+<div class="card"><span class="pill">🌙 COMING SOON</span><h3>MOONFALL: The Girl Who Ate The Moon</h3><p>A girl who swallows the moon to stop the night from eating her village. Beautiful. Sad. Magical.</p><p style="margin-top:12px;opacity:.6">Season One — In Production</p></div>
+<div class="card"><span class="pill">⚡ COMING SOON</span><h3>IRON HEART: The Boy With No Shadow</h3><p>A boy born without a shadow discovers his shadow was stolen to power a machine that controls the city.</p><p style="margin-top:12px;opacity:.6">Season One — In Production</p></div>
+</div>
+</section>
+
+<!-- CHARACTERS -->
+<section class="section" id="characters">
+<h2>MEET THE <span>CHARACTERS</span></h2><p class="sub">The heart of EMBERFALL.</p>
+<div class="grid3">
+<div class="card"><h3>🔥 REN — The Ember Boy</h3><p>Age 16. Quiet. Brave. Will burn his whole life to save his sister. Holds the last ember in his chest.</p></div>
+<div class="card"><h3>💙 MIRA — The Little Sister</h3><p>Age 9. Sick with the cold disease. Loves stories. The reason Ren fights. The heart of the story.</p></div>
+<div class="card"><h3>❄️ THE FROST QUEEN</h3><p>Ruler of Cinderfall. She banned fire. She fears the ember. She will do anything to kill it.</p></div>
+</div>
+</section>
+
+<!-- CHAPTER 1 -->
+<section class="section" id="chapter1">
+<h2>READ <span>CHAPTER 1 FREE</span></h2>
+<div class="story">
+<h3>CHAPTER 1: THE LAST EMBER</h3>
+<p>It was illegal to be warm in Cinderfall.<br><br>No candles. No stoves. No fire. The Frost Queen had banned it all. Anyone caught with a flame was taken to the Ice Tower and never came back.<br><br>Ren pulled his thin coat tighter as he walked through the snow. His breath came out in white clouds. His hands were numb. But he didn't care about his hands. He cared about the small girl coughing in the tiny house at the edge of the city.<br><br>Mira. His little sister. She was dying from the cold disease.<br><br>"Hold on, Mira," he whispered. "I'm coming. I'll find a way."<br><br>That night, in the ruins of the old forge, Ren found it. A single ember. Still burning. After 100 years of ice. It glowed orange in the dark like a tiny sun.<br><br>"Please," Ren said, falling to his knees. "Save her."<br><br>The ember spoke. Its voice was like crackling fire.<br><br>"I can save her. But fire is never free, boy. 1 flame = 1 day of your life. How many days will you give?"<br><br>Ren didn't hesitate. "All of them. If I have to."<br><br>And the ember jumped into his chest.</p>
+<div class="readmore"><a class="btn" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">Continue Reading — Get Full Book $1 →</a><a class="btn btn-ghost" href="https://www.youtube.com/@ArcForgeAnime" target="_blank">Watch on YouTube</a></div>
+</div>
+</section>
+
+<!-- SHOP -->
+<section class="section" id="shop">
+<h2>SHOP</h2><p class="sub">Support original anime. Every purchase helps us animate EMBERFALL.</p>
+<div class="grid3">
+<div class="card"><h3>📖 The Last Ember — Season One</h3><p>Full book. 10 Chapters. PDF. Instant download.</p><p style="font-size:24px;font-weight:800;margin:10px 0">$1 <s style="font-size:14px;opacity:.5">$5</s></p><a class="btn" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">Buy on Gumroad →</a></div>
+<div class="card"><h3>🎨 Ember Poster</h3><p>High-quality digital poster of the Season One cover. For your wall / phone wallpaper.</p><p style="font-size:24px;font-weight:800;margin:10px 0">Coming Soon</p><a class="btn btn-ghost" href="#contact">Notify Me</a></div>
+<div class="card"><h3>👕 ArcForge Tee</h3><p>Black tee with orange ember logo. Limited drop.</p><p style="font-size:24px;font-weight:800;margin:10px 0">Coming Soon</p><a class="btn btn-ghost" href="#contact">Notify Me</a></div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+<h2>JOIN THE <span>FORGE</span></h2><p class="sub">Get Chapter updates, new anime drops, and Season Two news first.</p>
+<div class="card">
+<form onsubmit="alert('Thank you for joining The Forge! We will email you Season Two news.');return false;">
+<input placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="3" placeholder="Message (optional) — What do you want to see next?"></textarea>
+<button class="btn" type="submit" style="border:0;cursor:pointer;width:100%">Join The Forge →</button>
+</form>
+<p style="text-align:center;margin-top:14px;font-size:13px;opacity:.7">YouTube: <a href="https://www.youtube.com/@ArcForgeAnime" target="_blank">youtube.com/@ArcForgeAnime</a> • Email: arcforgeanime@gmail.com • Gumroad: <a href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">arcverse.gumroad.com</a></p>
+</div>
+</section>
+
+<footer>
+<b>ARCFORGE ANIME</b><br>
+All stories are original. Created by Olojo Oluwasayemidotun Newton — ArcForge.<br>
+© 2026 ArcForgeAnime. All rights reserved. • <a href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">Get Season One — $1</a>
+</footer>
+
 </body>
 </html>
