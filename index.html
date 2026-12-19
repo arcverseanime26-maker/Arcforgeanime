@@ -45,6 +45,8 @@ nav{position:sticky;top:0;z-index:50;display:flex;justify-content:space-between;
 .section h2{font-family:'Bebas Neue';font-size:42px;letter-spacing:1px;margin-bottom:6px}
 .section h2 span{color:var(--orange)}
 .sub{opacity:.7;margin-bottom:22px;line-height:1.6}
+.trailer-wrap{max-width:360px;margin:0 auto;aspect-ratio:9/16;border-radius:20px;overflow:hidden;border:1px solid rgba(255,255,255,.15);box-shadow:0 20px 60px rgba(255,107,26,.25);background:#000}
+.trailer-wrap iframe{width:100%;height:100%;display:block;border:0}
 .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:18px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
@@ -72,15 +74,14 @@ footer a{color:var(--amber);font-weight:700}
 </head>
 <body>
 
-<div class="topbar">🔥 <b>SEASON ONE — FULL BOOK READY</b> — The Last Ember + From Dirt to Iron — Both $1 on Gumroad</div>
+<div class="topbar">🔥 <b>TRAILER LIVE</b> — The Last Ember + From Dirt to Iron — Both $1 on Gumroad</div>
 
 <nav>
 <div class="logo">ARC<span>FORGE</span> <small style="font-size:11px;opacity:.6">ANIME</small></div>
-<div class="navlinks"><a href="#book">BOOKS</a><a href="#series">SERIES</a><a href="#characters">CHARACTERS</a><a href="#shop">SHOP</a><a href="#read">READ FREE</a><a href="#contact">CONTACT</a></div>
+<div class="navlinks"><a href="#trailer">TRAILER</a><a href="#book">BOOKS</a><a href="#series">SERIES</a><a href="#characters">CHARACTERS</a><a href="#shop">SHOP</a><a href="#read">READ FREE</a><a href="#contact">JOIN</a></div>
 <a class="btn btn-small" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">Get Season One — $1</a>
 </nav>
 
-<!-- HERO - LAST EMBER -->
 <section class="hero">
 <div>
 <span class="kicker">✦ ORIGINAL ANIME • DARK FANTASY</span>
@@ -90,19 +91,31 @@ footer a{color:var(--amber);font-weight:700}
 <div class="tags"><span class="tag fire">🔥 FIRE</span><span class="tag ice">❄️ ICE</span><span class="tag">⚔️ BETRAYAL</span><span class="tag">💙 HOPE</span><span class="tag">10 CHAPTERS</span></div>
 <div class="hero-btns">
 <a class="btn" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">📖 Get Full Book — $1</a>
-<a class="btn btn-blue" href="https://www.youtube.com/@ArcForgeAnime" target="_blank">▶ Watch on YouTube</a>
+<a class="btn btn-blue" href="#trailer">▶ Watch Trailer</a>
 <a class="btn btn-ghost" href="#read">Read Chapter 1 Free ↓</a>
 </div>
 <p style="font-size:12px;margin-top:12px;opacity:.6">⭐ Season One Complete • No Cliffhanger Waiting • PDF • Read on Phone / Tablet / PC</p>
 </div>
 <div class="hero-card">
-<span class="badge">🔥 FULL SEASON</span><span class="badge2">SEASON ONE</span>
+<span class="badge">🔥 TRAILER LIVE</span><span class="badge2">SEASON ONE</span>
 <img src="hero.jpg" alt="The Last Ember Season One Cover">
 <div class="overlay"><div><b>THE LAST EMBER — SEASON ONE</b><br><small style="opacity:.7">By ArcForgeAnime</small></div><a class="btn btn-small" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">$1 →</a></div>
 </div>
 </section>
 
-<!-- SHOP - BOTH BOOKS -->
+<section class="section" id="trailer" style="text-align:center">
+<h2>WATCH THE <span>TRAILER</span></h2>
+<p class="sub">1 flame = 1 day of his life. Would you make the deal?</p>
+<div class="trailer-wrap">
+<iframe src="https://www.youtube-nocookie.com/embed/R7tvtBzJPic" title="EMBERFALL: The Last Ember Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</div>
+<div style="margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+<a class="btn" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">Get Season One — $1</a>
+<a class="btn btn-ghost" href="#read-ember">Read Chapter 1 Free</a>
+<a class="btn btn-ghost" href="https://youtube.com/shorts/R7tvtBzJPic" target="_blank">Open on YouTube</a>
+</div>
+</section>
+
 <section class="section" id="shop">
 <div id="book" style="scroll-margin-top:80px"></div>
 <h2>SHOP — <span>BOTH BOOKS — $1 EACH</span></h2>
@@ -138,12 +151,11 @@ footer a{color:var(--amber);font-weight:700}
 </div>
 </section>
 
-<!-- ALL SERIES - 4 ONLY, MOONFALL + IRON HEART REMOVED -->
 <section class="section" id="series">
 <h2>OUR <span>SERIES</span></h2>
 <p class="sub">Original anime worlds. Created by ArcForge. We don't copy anime. We forge new worlds.</p>
 <div class="grid2">
-<div class="card"><img src="hero.jpg" alt="The Last Ember"><span class="pill" style="color:#ffb800">🔥 NEW • BOOK READY • DARK FANTASY</span><h3>EMBERFALL: The Last Ember</h3><p>Ren trades his life for fire to save his sister. 1 flame = 1 day. How many days would you give for someone you love?</p><div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><a class="btn btn-small" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">Get Book $1</a><a class="btn btn-ghost btn-small" href="#read-ember">Read Free</a></div></div>
+<div class="card"><img src="hero.jpg" alt="The Last Ember"><span class="pill" style="color:#ffb800">🔥 TRAILER LIVE • BOOK READY • DARK FANTASY</span><h3>EMBERFALL: The Last Ember</h3><p>Ren trades his life for fire to save his sister. 1 flame = 1 day. How many days would you give for someone you love?</p><div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><a class="btn btn-small" href="#trailer">▶ Watch Trailer</a><a class="btn btn-ghost btn-small" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">Get Book $1</a><a class="btn btn-ghost btn-small" href="#read-ember">Read Free</a></div></div>
 <div class="card"><img src="dirt-new.jpg" alt="From Dirt to Iron"><span class="pill" style="color:#4ec9ff">⭐ FLAGSHIP • FEATURED • DARK FANTASY</span><h3>From Dirt to Iron</h3><p>Zero silver. Three days of grain. Two hundred starving mouths. Caelum Vance has 30 days to become worth robbing.</p><div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><a class="btn btn-blue btn-small" href="https://arcverse.gumroad.com/l/fromdirttoiron" target="_blank">Get Book $1</a><a class="btn btn-ghost btn-small" href="#read-dirt">Read Free</a></div></div>
 </div>
 <div class="grid2" style="margin-top:18px">
@@ -152,7 +164,6 @@ footer a{color:var(--amber);font-weight:700}
 </div>
 </section>
 
-<!-- CHARACTERS WITH VOTING -->
 <section class="section" id="characters">
 <h2>MEET THE <span>CHARACTERS</span> — VOTE FOR YOUR FAVOURITE</h2>
 <p class="sub">Tap ❤️ to vote. Your vote helps us decide who gets more screen time in Season Two.</p>
@@ -167,7 +178,6 @@ footer a{color:var(--amber);font-weight:700}
 <p style="text-align:center;margin-top:14px;font-size:12px;opacity:.6" id="voteMsg">Your votes are saved on this device. Share the site to get more votes for your favourite.</p>
 </section>
 
-<!-- READ FREE - BOTH BOOKS -->
 <section class="section" id="read">
 <h2>READ <span>FREE CHAPTERS</span> — THEN UNLOCK FULL SEASON</h2>
 <p class="sub">Read Chapter 1 free. Loved it? Unlock the full season for $1.</p>
@@ -176,7 +186,7 @@ footer a{color:var(--amber);font-weight:700}
 <span class="pill">🔥 THE LAST EMBER — CHAPTER 1 FREE</span>
 <h3>CHAPTER 1: THE LAST EMBER</h3>
 <p>It was illegal to be warm in Cinderfall.<br><br>No candles. No stoves. No fire. The Frost Queen had banned it all. Anyone caught with a flame was taken to the Ice Tower and never came back.<br><br>Ren pulled his thin coat tighter as he walked through the snow. His breath came out in white clouds. His hands were numb. But he didn't care about his hands. He cared about the small girl coughing in the tiny house at the edge of the city.<br><br>Mira. His little sister. She was dying from the cold disease.<br><br>"Hold on, Mira," he whispered. "I'm coming. I'll find a way."<br><br>That night, in the ruins of the old forge, Ren found it. A single ember. Still burning. After 100 years of ice. It glowed orange in the dark like a tiny sun.<br><br>"Please," Ren said, falling to his knees. "Save her."<br><br>The ember spoke. Its voice was like crackling fire.<br><br>"I can save her. But fire is never free, boy. 1 flame = 1 day of your life. How many days will you give?"<br><br>Ren didn't hesitate. "All of them. If I have to."<br><br>And the ember jumped into his chest.</p>
-<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><a class="btn" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">🔓 Unlock Full Season — $1 →</a><a class="btn btn-ghost btn-small" href="https://www.youtube.com/@ArcForgeAnime" target="_blank">Watch on YouTube</a></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><a class="btn" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">🔓 Unlock Full Season — $1 →</a><a class="btn btn-ghost btn-small" href="#trailer">▶ Watch Trailer</a></div>
 </div>
 <div class="story" id="read-dirt">
 <span class="pill">⚔️ FROM DIRT TO IRON — CHAPTER 1 FREE</span>
@@ -187,14 +197,15 @@ footer a{color:var(--amber);font-weight:700}
 </div>
 </section>
 
-<!-- CONTACT -->
 <section class="section" id="contact">
-<h2>JOIN THE <span>FORGE</span></h2><p class="sub">Get Chapter updates, new anime drops, and Season Two news first.</p>
+<h2>JOIN THE <span>FORGE</span></h2>
+<p class="sub">Be first to know when a new chapter, episode, or character vote drops. No spam. Only ArcForge updates.</p>
 <div class="card">
-<form onsubmit="alert('Thank you for joining The Forge! We will email you Season Two news.');return false;">
-<input placeholder="Your Name" required>
-<input type="email" placeholder="Your Email" required>
-<textarea rows="3" placeholder="Message (optional) — Which series do you love most?"></textarea>
+<form action="https://formspree.io/f/xvkrqajr" method="POST">
+<input name="name" placeholder="Your Name" required>
+<input type="email" name="email" placeholder="Your Email" required>
+<textarea name="message" rows="3" placeholder="Which series brought you here? Last Ember, Dirt to Iron, Wolves, or Room 402?"></textarea>
+<input type="hidden" name="_subject" value="New Forge Member!">
 <button class="btn" type="submit" style="width:100%">Join The Forge →</button>
 </form>
 <p style="text-align:center;margin-top:14px;font-size:13px;opacity:.7">YouTube: <a href="https://www.youtube.com/@ArcForgeAnime" target="_blank">youtube.com/@ArcForgeAnime</a> • Email: arcforgeanime@gmail.com • Gumroad: <a href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">arcverse.gumroad.com</a></p>
