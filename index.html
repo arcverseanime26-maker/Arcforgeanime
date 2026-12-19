@@ -105,9 +105,9 @@ footer a{color:var(--amber);font-weight:700}
 
 <section class="section" id="trailer" style="text-align:center">
 <h2>WATCH THE <span>TRAILER</span></h2>
-<p class="sub">1 flame = 1 day of his life. Would you make the deal?</p>
+<p class="sub">1 flame = 1 day of his life. Would you make the deal? Tap video to unmute 🔊</p>
 <div class="trailer-wrap">
-<iframe src="https://www.youtube-nocookie.com/embed/R7tvtBzJPic" title="EMBERFALL: The Last Ember Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+<iframe id="trailerPlayer" data-src="https://www.youtube-nocookie.com/embed/R7tvtBzJPic?autoplay=1&mute=1&playsinline=1&loop=1&playlist=R7tvtBzJPic&rel=0&enablejsapi=1" title="EMBERFALL: The Last Ember Trailer" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
 </div>
 <div style="margin-top:18px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
 <a class="btn" href="https://arcverse.gumroad.com/l/last-ember-season-one" target="_blank">Get Season One — $1</a>
@@ -249,6 +249,31 @@ window.addEventListener('load',function(){
     }
   });
 });
+</script>
+
+<script>
+const trailerPlayer = document.getElementById('trailerPlayer');
+function trailerCommand(command) {
+  if (!trailerPlayer.src) return;
+  trailerPlayer.contentWindow.postMessage(
+    JSON.stringify({ event: 'command', func: command, args: [] }),
+    '*'
+  );
+}
+const trailerObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      if (!trailerPlayer.src) {
+        trailerPlayer.src = trailerPlayer.dataset.src;
+      } else {
+        trailerCommand('playVideo');
+      }
+    } else {
+      trailerCommand('pauseVideo');
+    }
+  });
+}, { threshold: 0.5 });
+trailerObserver.observe(trailerPlayer);
 </script>
 </body>
 </html>
